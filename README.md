@@ -117,12 +117,12 @@ I enjoy moving between understanding a problem, exploring the evidence, and buil
   <img src="https://img.shields.io/badge/DATA%20ANALYSIS-0F766E?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Data Analysis" />
   <img src="https://img.shields.io/badge/BUSINESS%20ANALYSIS-365EBD?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Business Analysis" />
   <img src="https://img.shields.io/badge/MARKET%20RESEARCH-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Market Research" />
-  <img src="https://img.shields.io/badge/STAKEHOLDER%20ENGAGEMENT-0E7490?style=for-the-badge&logo=microsoftteams&logoColor=white" alt="Stakeholder Engagement" />
+  <img src="https://img.shields.io/badge/STAKEHOLDER%20ENGAGEMENT-0E7490?style=for-the-badge&logo=slack&logoColor=white" alt="Stakeholder Engagement" />
   <img src="https://img.shields.io/badge/DIGITAL%20TRANSFORMATION-475569?style=for-the-badge&logo=dependabot&logoColor=white" alt="Digital Transformation" />
   <img src="https://img.shields.io/badge/COMMERCIAL%20STUDIES-0F766E?style=for-the-badge&logo=shopify&logoColor=white" alt="Commercial Studies" />
   <img src="https://img.shields.io/badge/OPERATIONAL%20RESEARCH-365EBD?style=for-the-badge&logo=wolframmathematica&logoColor=white" alt="Operational Research" />
   <img src="https://img.shields.io/badge/PROCESS%20IMPROVEMENT-7C3AED?style=for-the-badge&logo=jira&logoColor=white" alt="Process Improvement" />
-  <img src="https://img.shields.io/badge/DECISION%20SUPPORT-0E7490?style=for-the-badge&logo=tableau&logoColor=white" alt="Decision Support" />
+  <img src="https://img.shields.io/badge/DECISION%20SUPPORT-0E7490?style=for-the-badge&logo=looker&logoColor=white" alt="Decision Support" />
   <img src="https://img.shields.io/badge/STRATEGIC%20RECOMMENDATIONS-475569?style=for-the-badge&logo=target&logoColor=white" alt="Strategic Recommendations" />
 </p>
 ## GitHub at a glance
