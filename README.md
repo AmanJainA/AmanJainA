@@ -119,9 +119,6 @@ I enjoy moving between understanding a problem, exploring the evidence, and buil
   <img src="https://img.shields.io/badge/MARKET%20RESEARCH-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Market Research" />
   <img src="https://img.shields.io/badge/STAKEHOLDER%20ENGAGEMENT-0E7490?style=for-the-badge&logo=microsoftteams&logoColor=white" alt="Stakeholder Engagement" />
   <img src="https://img.shields.io/badge/DIGITAL%20TRANSFORMATION-475569?style=for-the-badge&logo=dependabot&logoColor=white" alt="Digital Transformation" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/COMMERCIAL%20STUDIES-0F766E?style=for-the-badge" alt="Commercial Studies" />
   <img src="https://img.shields.io/badge/OPERATIONAL%20RESEARCH-365EBD?style=for-the-badge" alt="Operational Research" />
   <img src="https://img.shields.io/badge/PROCESS%20IMPROVEMENT-7C3AED?style=for-the-badge" alt="Process Improvement" />
