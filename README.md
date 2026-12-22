@@ -122,7 +122,7 @@ I enjoy moving between understanding a problem, exploring the evidence, and buil
   <img src="https://img.shields.io/badge/COMMERCIAL%20STUDIES-0F766E?style=for-the-badge&logo=shopify&logoColor=white" alt="Commercial Studies" />
   <img src="https://img.shields.io/badge/OPERATIONAL%20RESEARCH-365EBD?style=for-the-badge&logo=wolframmathematica&logoColor=white" alt="Operational Research" />
   <img src="https://img.shields.io/badge/PROCESS%20IMPROVEMENT-7C3AED?style=for-the-badge&logo=jira&logoColor=white" alt="Process Improvement" />
-  <img src="https://img.shields.io/badge/DECISION%20SUPPORT-0E7490?style=for-the-badge&logo=powerbi&logoColor=white" alt="Decision Support" />
+  <img src="https://img.shields.io/badge/DECISION%20SUPPORT-0E7490?style=for-the-badge&logo=tableau&logoColor=white" alt="Decision Support" />
   <img src="https://img.shields.io/badge/STRATEGIC%20RECOMMENDATIONS-475569?style=for-the-badge&logo=target&logoColor=white" alt="Strategic Recommendations" />
 </p>
 ## GitHub at a glance
