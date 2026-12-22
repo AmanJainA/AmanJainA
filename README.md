@@ -121,7 +121,13 @@ I enjoy moving between understanding a problem, exploring the evidence, and buil
   <img src="https://img.shields.io/badge/DIGITAL%20TRANSFORMATION-475569?style=for-the-badge&logo=dependabot&logoColor=white" alt="Digital Transformation" />
 </p>
 
-<p align="center"><sub>Commercial Studies · Operational Research · Process Improvement · Decision Support · Strategic Recommendations</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/COMMERCIAL%20STUDIES-0F766E?style=for-the-badge" alt="Commercial Studies" />
+  <img src="https://img.shields.io/badge/OPERATIONAL%20RESEARCH-365EBD?style=for-the-badge" alt="Operational Research" />
+  <img src="https://img.shields.io/badge/PROCESS%20IMPROVEMENT-7C3AED?style=for-the-badge" alt="Process Improvement" />
+  <img src="https://img.shields.io/badge/DECISION%20SUPPORT-0E7490?style=for-the-badge" alt="Decision Support" />
+  <img src="https://img.shields.io/badge/STRATEGIC%20RECOMMENDATIONS-475569?style=for-the-badge" alt="Strategic Recommendations" />
+</p>
 ## GitHub at a glance
 
 <div align="center">
