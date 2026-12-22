@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><circle cx="48" cy="48" r="7" fill="#61DAFB"/><g fill="none" stroke="#61DAFB" stroke-width="4"><ellipse cx="48" cy="48" rx="38" ry="15"/><ellipse cx="48" cy="48" rx="38" ry="15" transform="rotate(60 48 48)"/><ellipse cx="48" cy="48" rx="38" ry="15" transform="rotate(120 48 48)"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <style>
+    .orbit { transform-origin:48px 48px; animation: orbit-spin 9s linear infinite; }
+    .core { transform-origin:48px 48px; animation: core-pulse 2s ease-in-out infinite; }
+    @keyframes orbit-spin { to { transform: rotate(360deg); } }
+    @keyframes core-pulse { 0%,100% { transform: scale(1); opacity:1; } 50% { transform: scale(1.3); opacity:.72; } }
+    @media (prefers-reduced-motion:reduce) { .orbit,.core { animation:none; } }
+  </style>
+  <g class="orbit" fill="none" stroke="#61DAFB" stroke-width="4">
+    <ellipse cx="48" cy="48" rx="38" ry="15"/>
+    <ellipse cx="48" cy="48" rx="38" ry="15" transform="rotate(60 48 48)"/>
+    <ellipse cx="48" cy="48" rx="38" ry="15" transform="rotate(120 48 48)"/>
+  </g>
+  <circle class="core" cx="48" cy="48" r="7" fill="#61DAFB"/>
+</svg>
