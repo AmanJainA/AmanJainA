@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><rect width="96" height="96" rx="18" fill="#F7DF1E"/><path d="M54 72c2 4 5 6 10 6 4 0 7-2 7-5 0-4-3-5-8-7l-3-1c-9-4-15-8-15-18 0-9 7-16 18-16 8 0 14 3 18 11l-10 6c-2-4-4-6-8-6s-6 2-6 5c0 4 2 5 8 8l3 1c11 5 17 9 17 19 0 11-9 17-21 17-11 0-19-5-23-13zM17 71l10-6c2 4 4 7 8 7 3 0 5-2 5-7V32h12v34c0 13-8 19-17 19-9 0-15-5-18-14z" fill="#222"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <style>
+    .tile { transform-origin:48px 48px; animation: tile-float 3s ease-in-out infinite; }
+    .mark { animation: mark-glow 2.8s ease-in-out infinite; }
+    @keyframes tile-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-3px); } }
+    @keyframes mark-glow { 0%,100% { opacity:1; } 50% { opacity:.72; } }
+    @media (prefers-reduced-motion:reduce) { .tile,.mark { animation:none; } }
+  </style>
+  <g class="tile"><rect width="96" height="96" rx="18" fill="#F7DF1E"/>
+    <path class="mark" d="M54 72c2 4 5 6 10 6 4 0 7-2 7-5 0-4-3-5-8-7l-3-1c-9-4-15-8-15-18 0-9 7-16 18-16 8 0 14 3 18 11l-10 6c-2-4-4-6-8-6s-6 2-6 5c0 4 2 5 8 8l3 1c11 5 17 9 17 19 0 11-9 17-21 17-11 0-19-5-23-13zM17 71l10-6c2 4 4 7 8 7 3 0 5-2 5-7V32h12v34c0 13-8 19-17 19-9 0-15-5-18-14z" fill="#222"/>
+  </g>
+</svg>
