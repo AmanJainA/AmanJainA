@@ -97,13 +97,13 @@ I enjoy moving between understanding a problem, exploring the evidence, and buil
 ### Development & data
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="42" alt="Animated React icon" />
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="42" alt="Animated JavaScript icon" />
+  <img src="./assets/react-icon.svg" width="42" alt="Animated React icon" />
+  <img src="./assets/javascript-icon.svg" width="42" alt="Animated JavaScript icon" />
   <img src="./assets/php-animated.svg" width="42" alt="Animated PHP icon" />
   <img src="./assets/nodejs-animated.svg" width="42" alt="Animated Node.js icon" />
   <img src="./assets/flutter-animated.svg" width="42" alt="Animated Flutter icon" />
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="42" alt="Animated MySQL icon" />
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" width="42" alt="Animated GitHub icon" />
+  <img src="./assets/mysql-icon.svg" width="42" alt="Animated MySQL icon" />
+  <img src="./assets/github-icon.svg" width="42" alt="Animated GitHub icon" />
   <img src="./assets/ibm-db2-animated.svg" width="48" alt="Animated IBM Db2 icon" />
   <img src="./assets/sql-server-animated.svg" width="48" alt="Animated Microsoft SQL Server icon" />
   <img src="./assets/web-tools-animated.svg" width="420" alt="Animated HTML, CSS, Bootstrap, jQuery, Supabase, Git and Postman icons" />
