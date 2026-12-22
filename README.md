@@ -117,7 +117,7 @@ I enjoy moving between understanding a problem, exploring the evidence, and buil
   <img src="https://img.shields.io/badge/DATA%20ANALYSIS-0F766E?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Data Analysis" />
   <img src="https://img.shields.io/badge/BUSINESS%20ANALYSIS-365EBD?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Business Analysis" />
   <img src="https://img.shields.io/badge/MARKET%20RESEARCH-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Market Research" />
-  <a href="https://www.microsoft.com/microsoft-teams/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Microsoft_Office_Teams_%282025%E2%80%93present%29.svg" height="28" alt="Official Microsoft Teams icon" /><img src="https://img.shields.io/badge/STAKEHOLDER%20ENGAGEMENT-0E7490?style=for-the-badge" alt="Stakeholder Engagement" /></a>
+  <img src="https://img.shields.io/badge/STAKEHOLDER%20ENGAGEMENT-0E7490?style=for-the-badge" alt="Stakeholder Engagement" />
   <img src="https://img.shields.io/badge/DIGITAL%20TRANSFORMATION-475569?style=for-the-badge&logo=dependabot&logoColor=white" alt="Digital Transformation" />
   <img src="https://img.shields.io/badge/COMMERCIAL%20STUDIES-0F766E?style=for-the-badge&logo=shopify&logoColor=white" alt="Commercial Studies" />
   <img src="https://img.shields.io/badge/OPERATIONAL%20RESEARCH-365EBD?style=for-the-badge&logo=wolframmathematica&logoColor=white" alt="Operational Research" />
