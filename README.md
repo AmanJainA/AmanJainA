@@ -109,7 +109,7 @@ I enjoy moving between understanding a problem, exploring the evidence, and buil
   <img src="./assets/web-tools-animated.svg" width="420" alt="Animated HTML, CSS, Bootstrap, jQuery, Supabase, Git and Postman icons" />
 </p>
 
-<p align="center"><sub>React · JavaScript · HTML · CSS · Bootstrap · jQuery · PHP · Node.js · Flutter · MySQL · Supabase · Microsoft SQL Server · IBM Db2 · Git · GitHub · Postman</sub></p>
+
 
 ### Consulting & Analysis
 
